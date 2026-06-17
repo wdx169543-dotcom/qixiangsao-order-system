@@ -1,0 +1,6 @@
+{
+  "name": "init-menus",
+  "version": "1.0.0",
+  "description": "初始化店铺管理菜单到opendb-admin-menus集合",
+  "main": "index.js"
+}

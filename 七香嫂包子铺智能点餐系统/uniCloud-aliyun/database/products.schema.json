@@ -1,0 +1,103 @@
+{
+  "bsonType": "object",
+  "required": ["name", "category_id", "price"],
+  "permission": {
+    "read": true,
+    "create": true,
+    "update": true,
+    "delete": true
+  },
+  "properties": {
+    "_id": {
+      "description": "ID，系统自动生成"
+    },
+    "name": {
+      "bsonType": "string",
+      "title": "商品名称",
+      "description": "商品名称"
+    },
+    "category_id": {
+      "bsonType": "string",
+      "title": "所属分类ID",
+      "description": "关联categories表的_id"
+    },
+    "category_name": {
+      "bsonType": "string",
+      "title": "分类名称",
+      "description": "冗余存储分类名称"
+    },
+    "description": {
+      "bsonType": "string",
+      "title": "商品描述",
+      "description": "商品详细描述"
+    },
+    "image_url": {
+      "bsonType": "string",
+      "title": "商品图片",
+      "description": "商品图片URL或云存储fileID"
+    },
+    "price": {
+      "bsonType": "number",
+      "title": "价格",
+      "description": "商品单价（元）"
+    },
+    "sold": {
+      "bsonType": "string",
+      "title": "已售数量",
+      "description": "已售数量展示文本"
+    },
+    "is_single": {
+      "bsonType": "bool",
+      "title": "是否单品",
+      "description": "true-单品无规格 false-有规格选择",
+      "defaultValue": true
+    },
+    "is_pickup": {
+      "bsonType": "int",
+      "title": "支持自取",
+      "description": "1-支持自取 0-不支持",
+      "defaultValue": 1
+    },
+    "is_takeout": {
+      "bsonType": "int",
+      "title": "支持外卖",
+      "description": "1-支持外卖 0-不支持",
+      "defaultValue": 1
+    },
+    "labels": {
+      "bsonType": "array",
+      "title": "标签",
+      "description": "商品标签列表",
+      "items": {
+        "bsonType": "object",
+        "properties": {
+          "name": {
+            "bsonType": "string",
+            "title": "标签名"
+          },
+          "label_color": {
+            "bsonType": "string",
+            "title": "标签颜色"
+          }
+        }
+      }
+    },
+    "sort": {
+      "bsonType": "int",
+      "title": "排序",
+      "description": "排序权重",
+      "defaultValue": 0
+    },
+    "status": {
+      "bsonType": "int",
+      "title": "状态",
+      "description": "1-上架 0-下架",
+      "defaultValue": 1
+    },
+    "create_time": {
+      "bsonType": "timestamp",
+      "title": "创建时间",
+      "description": "记录创建时间"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+<view><uni-nav-menu wx:if="{{d}}" u-s="{{['d']}}" bindselect="{{c}}" u-i="6cf1d8d2-0" bind:__l="__l" u-p="{{d}}"><uni-menu-sidebar wx:if="{{a}}" u-i="6cf1d8d2-1,6cf1d8d2-0" bind:__l="__l" u-p="{{a}}"></uni-menu-sidebar><uni-menu-sidebar wx:if="{{b}}" u-i="6cf1d8d2-2,6cf1d8d2-0" bind:__l="__l" u-p="{{b}}"></uni-menu-sidebar></uni-nav-menu></view>

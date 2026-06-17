@@ -1,0 +1,11 @@
+{
+	"name": "menu",
+	"version": "1.0.0",
+	"main": "index.obj.js",
+	"description": "菜单数据云对象",
+	"cloudfunction-config": {
+		"concurrency": 1,
+		"memorySize": 256,
+		"timeout": 10
+	}
+}

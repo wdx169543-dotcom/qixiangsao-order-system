@@ -1,0 +1,74 @@
+[
+	{
+		"menu_id": "index",
+		"name": "首页",
+		"icon": "uni-icons-home",
+		"url": "/",
+		"sort": 100,
+		"parent_id": "",
+		"permission": [],
+		"enable": true,
+		"create_date": 1602662469396,
+		"_id": "index"
+	},
+	{
+		"menu_id": "shop_management",
+		"name": "店铺管理",
+		"icon": "uni-icons-shop",
+		"url": "",
+		"sort": 200,
+		"parent_id": "",
+		"permission": [],
+		"enable": true,
+		"create_date": 1702662469396,
+		"_id": "shop_management"
+	},
+	{
+		"menu_id": "shop_categories",
+		"name": "商品分类",
+		"icon": "",
+		"url": "/pages/categories/list",
+		"sort": 210,
+		"parent_id": "shop_management",
+		"permission": [],
+		"enable": true,
+		"create_date": 1702662469397,
+		"_id": "shop_categories"
+	},
+	{
+		"menu_id": "shop_products",
+		"name": "商品管理",
+		"icon": "",
+		"url": "/pages/products/list",
+		"sort": 215,
+		"parent_id": "shop_management",
+		"permission": [],
+		"enable": true,
+		"create_date": 1702662469400,
+		"_id": "shop_products"
+	},
+	{
+		"menu_id": "shop_zhuohao",
+		"name": "桌号管理",
+		"icon": "",
+		"url": "/pages/zhuohao/list",
+		"sort": 220,
+		"parent_id": "shop_management",
+		"permission": [],
+		"enable": true,
+		"create_date": 1702662469398,
+		"_id": "shop_zhuohao"
+	},
+	{
+		"menu_id": "shop_orders",
+		"name": "订单管理",
+		"icon": "",
+		"url": "/pages/orders/list",
+		"sort": 230,
+		"parent_id": "shop_management",
+		"permission": [],
+		"enable": true,
+		"create_date": 1702662469399,
+		"_id": "shop_orders"
+	}
+]

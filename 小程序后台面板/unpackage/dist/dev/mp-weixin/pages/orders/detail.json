@@ -1,0 +1,12 @@
+{
+  "navigationBarTitleText": "订单详情",
+  "usingComponents": {
+    "uni-dateformat": "../../uni_modules/uni-dateformat/components/uni-dateformat/uni-dateformat",
+    "uni-tag": "../../uni_modules/uni-tag/components/uni-tag/uni-tag",
+    "uni-card": "../../uni_modules/uni-card/components/uni-card/uni-card",
+    "uni-th": "../../uni_modules/uni-table/components/uni-th/uni-th",
+    "uni-tr": "../../uni_modules/uni-table/components/uni-tr/uni-tr",
+    "uni-td": "../../uni_modules/uni-table/components/uni-td/uni-td",
+    "uni-table": "../../uni_modules/uni-table/components/uni-table/uni-table"
+  }
+}

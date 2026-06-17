@@ -1,0 +1,78 @@
+{
+  "bsonType": "object",
+  "required": ["table_number", "products", "total_amount", "status"],
+  "permission": {
+    "read": true,
+    "create": true,
+    "update": true,
+    "delete": true
+  },
+  "properties": {
+    "_id": {
+      "description": "ID，系统自动生成"
+    },
+    "order_no": {
+      "bsonType": "string",
+      "title": "订单号",
+      "description": "订单编号"
+    },
+    "table_number": {
+      "bsonType": "string",
+      "title": "桌号",
+      "description": "下单桌号"
+    },
+    "products": {
+      "bsonType": "array",
+      "title": "商品列表",
+      "description": "下单的商品详情列表",
+      "items": {
+        "bsonType": "object",
+        "properties": {
+          "name": {
+            "bsonType": "string",
+            "title": "商品名称"
+          },
+          "price": {
+            "bsonType": "number",
+            "title": "单价"
+          },
+          "quantity": {
+            "bsonType": "int",
+            "title": "数量"
+          },
+          "category": {
+            "bsonType": "string",
+            "title": "分类"
+          }
+        }
+      }
+    },
+    "total_amount": {
+      "bsonType": "number",
+      "title": "总金额",
+      "description": "订单总金额（元）"
+    },
+    "status": {
+      "bsonType": "int",
+      "title": "订单状态",
+      "description": "订单状态：0-待接单 1-制作中 2-已完成 3-已取消",
+      "enum": [
+        { "value": 0, "text": "待接单" },
+        { "value": 1, "text": "制作中" },
+        { "value": 2, "text": "已完成" },
+        { "value": 3, "text": "已取消" }
+      ],
+      "defaultValue": 0
+    },
+    "remark": {
+      "bsonType": "string",
+      "title": "备注",
+      "description": "用户备注信息"
+    },
+    "create_time": {
+      "bsonType": "timestamp",
+      "title": "下单时间",
+      "description": "订单创建时间"
+    }
+  }
+}

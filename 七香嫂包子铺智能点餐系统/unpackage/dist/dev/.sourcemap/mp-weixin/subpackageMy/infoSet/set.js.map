@@ -1,0 +1,1 @@
+{"version":3,"file":"set.js","sources":["../../hbuilder/HBuilderX/plugins/uniapp-cli-vite/uniPage:/c3VicGFja2FnZU15XGluZm9TZXRcc2V0LnZ1ZQ"],"sourcesContent":["import MiniProgramPage from 'D:/xiaochengxu/七香嫂包子铺智能点餐系统/subpackageMy/infoSet/set.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AACA,GAAG,WAAW,eAAe;"}
